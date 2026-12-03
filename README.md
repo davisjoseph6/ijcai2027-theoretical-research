@@ -1,6 +1,6 @@
 # IJCAI 2027 — Historical-Loss Detection under Restorative Observations
 
-Private theoretical research repository prepared for supervisor evaluation.
+Public theoretical research repository prepared for supervisor evaluation.
 
 ## Scientific contributions
 
