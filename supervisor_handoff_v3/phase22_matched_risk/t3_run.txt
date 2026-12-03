@@ -1,0 +1,4 @@
+adaptive false alarm 1/20 timely 1007/1350 1007/1350 support 9869/14850 value 1007/1350
+fixed false alarm 1/20 timely 2135843/3096900 2135843/3096900 support 411187/774225 value 2135843/3096900
+Exact adaptive gap: 34843/619380
+PASS: replay of original exact T3 certificates, including all policy classes

@@ -1,0 +1,13 @@
+Independent prefix nodes checked (including root): 8191
+Run policies checked: 364
+Common FA ceiling: 0.02434606740978391
+Run-family exact optimum: 0.9586977852114169
+Rolling-count detector: 0.9658370822363337
+Global feasible policy FA: 0.02434606740978391
+Global certified lower: 0.9733007266705472
+Global certified upper: 0.9733007266705472
+Global certificate width: 0 0.0
+Gap of global feasible policy over scan: 0.007463644434213592
+Scan regret upper bound: 0.007463644434213592
+Deterministic stopping trees in mixture: 9
+PASS: exact rational global certificate; not human review

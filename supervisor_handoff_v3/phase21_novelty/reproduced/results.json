@@ -1,0 +1,108 @@
+{
+  "cases": [
+    {
+      "m": 2,
+      "N": 3,
+      "K": 3,
+      "J": 2,
+      "rho": "1",
+      "ordered_suffixes": 6,
+      "uniquely_exposed_suffixes": 2,
+      "weighted_comparisons": 10,
+      "latent_lr_checks": 12,
+      "minimum_exact_support_gap": "1/2"
+    },
+    {
+      "m": 2,
+      "N": 3,
+      "K": 3,
+      "J": 2,
+      "rho": "107/108",
+      "ordered_suffixes": 6,
+      "uniquely_exposed_suffixes": 2,
+      "weighted_comparisons": 10,
+      "latent_lr_checks": 12,
+      "minimum_exact_support_gap": "55/108"
+    },
+    {
+      "m": 3,
+      "N": 5,
+      "K": 5,
+      "J": 3,
+      "rho": "1",
+      "ordered_suffixes": 60,
+      "uniquely_exposed_suffixes": 6,
+      "weighted_comparisons": 354,
+      "latent_lr_checks": 180,
+      "minimum_exact_support_gap": "1/2"
+    },
+    {
+      "m": 3,
+      "N": 5,
+      "K": 5,
+      "J": 3,
+      "rho": "1535/1536",
+      "ordered_suffixes": 60,
+      "uniquely_exposed_suffixes": 6,
+      "weighted_comparisons": 354,
+      "latent_lr_checks": 180,
+      "minimum_exact_support_gap": "787459/1572864"
+    },
+    {
+      "m": 4,
+      "N": 7,
+      "K": 7,
+      "J": 4,
+      "rho": "1",
+      "ordered_suffixes": 840,
+      "uniquely_exposed_suffixes": 24,
+      "weighted_comparisons": 20136,
+      "latent_lr_checks": 3360,
+      "minimum_exact_support_gap": "1/2"
+    },
+    {
+      "m": 4,
+      "N": 7,
+      "K": 7,
+      "J": 4,
+      "rho": "24999/25000",
+      "ordered_suffixes": 840,
+      "uniquely_exposed_suffixes": 24,
+      "weighted_comparisons": 20136,
+      "latent_lr_checks": 3360,
+      "minimum_exact_support_gap": "1953281278131/3906250000000"
+    },
+    {
+      "m": 5,
+      "N": 9,
+      "K": 9,
+      "J": 5,
+      "rho": "1",
+      "ordered_suffixes": 15120,
+      "uniquely_exposed_suffixes": 120,
+      "weighted_comparisons": 1814280,
+      "latent_lr_checks": 0,
+      "minimum_exact_support_gap": "1/2"
+    },
+    {
+      "m": 5,
+      "N": 9,
+      "K": 9,
+      "J": 5,
+      "rho": "466559/466560",
+      "ordered_suffixes": 15120,
+      "uniquely_exposed_suffixes": 120,
+      "weighted_comparisons": 1814280,
+      "latent_lr_checks": 0,
+      "minimum_exact_support_gap": "789733608418143871493/1579460446107205632000"
+    }
+  ],
+  "scalar_counterexample": {
+    "full_slope": "11/2",
+    "scalar_first_max_only_slope": "81/16",
+    "difference": "7/16"
+  },
+  "total_weighted_comparisons": 3669560,
+  "total_latent_lr_checks": 7104,
+  "status": "PASS_EXACT_ARITHMETIC_NOT_PEER_REVIEW"
+}

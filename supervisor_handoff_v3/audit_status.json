@@ -1,0 +1,68 @@
+{
+  "status": "COLLECTED_FOR_SUPERVISOR_REVIEW",
+  "scientific_approval": "NOT_ASSESSED",
+  "independent_human_review": "DEFERRED",
+  "final_novelty_adjudication": "DEFERRED",
+  "submission_eligibility": "NOT_ASSESSED",
+  "phase_checks": {
+    "phase19_two_probe": {
+      "manifest_files": 9,
+      "identical_reproductions": 4,
+      "totals": {
+        "total_cases": 128,
+        "exact_full_lp_comparisons": 120,
+        "full_alarm_paths_checked": 82076
+      }
+    },
+    "phase20_suffix_fpt": {
+      "manifest_files": 10,
+      "identical_reproductions": 4,
+      "totals": {
+        "total_cases": 108,
+        "full_lp_comparisons": 96,
+        "alarm_paths_checked": 71188
+      }
+    },
+    "phase21_novelty": {
+      "manifest_files": 5,
+      "identical_reproductions": 1
+    },
+    "phase22_matched_risk": {
+      "manifest_files": 8,
+      "identical_reproductions": 2
+    },
+    "phase23_global_frontier": {
+      "manifest_files": 7,
+      "identical_reproductions": 1
+    }
+  },
+  "cross_phase_arithmetic": {
+    "sharpness_cases": 8,
+    "weighted_comparisons": 3669560,
+    "run_rules": 364,
+    "normalized_onset_partitions": 16,
+    "common_false_alarm_ceiling": "4869213481956782056959/200000000000000000000000",
+    "run_risk": "2119779413960830968377200907047167/208793508898324015032304108000000000",
+    "run_optimum": "50042468636835875256375792/52198377224581003758076027",
+    "scan": "15091204409942713104695607/15625000000000000000000000",
+    "global_optimum": "247915045269582823915620019243151688147501895175229966078780533390673670169461017597/254715771267989241063698960300195067107187870680282700174594882812500000000000000000",
+    "exact_global_width": "0",
+    "scan_minus_run": "5822808112889570464107977757873677762301798913389/815599644134078183719937921875000000000000000000000",
+    "global_minus_scan": "760443179412300104435788143540461220400807329682455997805694461466743909025045818997/101886308507195696425479584120078026842875148272113080069837953125000000000000000000000",
+    "robust_gap_lower": "1907929821045995182252275732873677762301798913389/815599644134078183719937921875000000000000000000000",
+    "t3_reported_gap": "34843/619380"
+  },
+  "limitations": [
+    "Checks stored manifests, reproduction equality, and selected cross-phase arithmetic, not proofs or independent authorship.",
+    "No automatic verification of source authenticity, priority, or classroom calibration.",
+    "Phase 18 not included; its contents were not available for inspection.",
+    "Five formal review records deliberately excluded; keep genuine originals separately.",
+    "Private AI-assisted dossier, not anonymous submission material."
+  ],
+  "prior_handoff": {
+    "phase14_hashes": 30,
+    "baseline_commit": "e69f6bc77e151ddefdd3a5dbe2732cafe9246aef",
+    "working_references": 13,
+    "prior_files_copied": 47
+  }
+}

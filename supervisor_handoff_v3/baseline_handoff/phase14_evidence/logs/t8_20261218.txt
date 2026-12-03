@@ -1,0 +1,64 @@
+COMMAND: ["/home/davis/ijcai2027_theory/.venv-theory/bin/python", "-B", "-m", "experiments.t8_window_study", "--seed", "20261218", "--banks", "12", "--output", "/home/davis/ijcai_phase14_extended_evidence/results/t8_20261218"]
+homogeneous_moderate: aware=0.274555 best_baseline=0.274555 old=0.833250 ROC=0.408000
+homogeneous_qualified: aware=0.934505 best_baseline=0.953697 old=1.000000 ROC=0.998698
+N12_bank0: aware=0.107063 best_baseline=0.179467 old=0.962600 ROC=0.873000
+N12_bank1: aware=0.223920 best_baseline=0.314376 old=0.929920 ROC=0.730530
+N12_bank2: aware=0.387187 best_baseline=0.361616 old=0.963880 ROC=0.801000
+N12_bank3: aware=0.052253 best_baseline=0.178222 old=0.965840 ROC=0.873000
+N12_bank4: aware=0.323976 best_baseline=0.318199 old=0.946520 ROC=0.873000
+N12_bank5: aware=0.101453 best_baseline=0.173903 old=0.817160 ROC=0.646880
+N12_bank6: aware=0.261100 best_baseline=0.261100 old=0.957200 ROC=0.873000
+N12_bank7: aware=0.135733 best_baseline=0.287625 old=0.971880 ROC=0.873000
+N12_bank8: aware=0.173721 best_baseline=0.219548 old=0.938840 ROC=0.873000
+N12_bank9: aware=0.328488 best_baseline=0.368102 old=0.971240 ROC=0.873000
+N12_bank10: aware=0.366140 best_baseline=0.377256 old=0.963600 ROC=0.873000
+N12_bank11: aware=0.118880 best_baseline=0.201903 old=0.984840 ROC=0.873000
+N24_bank0: aware=0.000000 best_baseline=0.032884 old=0.865255 ROC=0.933307
+N24_bank1: aware=0.163214 best_baseline=0.292642 old=0.967313 ROC=0.933307
+N24_bank2: aware=0.000000 best_baseline=0.080896 old=0.962075 ROC=0.933307
+N24_bank3: aware=0.000000 best_baseline=0.100136 old=0.940263 ROC=0.933307
+N24_bank4: aware=0.110342 best_baseline=0.188663 old=0.977947 ROC=0.933307
+N24_bank5: aware=0.068600 best_baseline=0.180287 old=0.984398 ROC=0.933307
+N24_bank6: aware=0.006623 best_baseline=0.094071 old=0.893602 ROC=0.933307
+N24_bank7: aware=0.027540 best_baseline=0.121960 old=0.970657 ROC=0.933307
+N24_bank8: aware=0.037565 best_baseline=0.118362 old=0.935310 ROC=0.933307
+N24_bank9: aware=0.126798 best_baseline=0.210599 old=0.963841 ROC=0.933307
+N24_bank10: aware=0.057588 best_baseline=0.135099 old=0.954202 ROC=0.933307
+N24_bank11: aware=0.047997 best_baseline=0.121734 old=0.957372 ROC=0.933307
+N48_bank0: aware=0.016633 best_baseline=0.104317 old=0.943222 ROC=0.902218
+N48_bank1: aware=0.080627 best_baseline=0.122042 old=0.945565 ROC=0.902218
+N48_bank2: aware=0.124101 best_baseline=0.157491 old=0.963704 ROC=0.902218
+N48_bank3: aware=0.039858 best_baseline=0.083939 old=0.966918 ROC=0.902218
+N48_bank4: aware=0.094160 best_baseline=0.130781 old=0.962139 ROC=0.902218
+N48_bank5: aware=0.015909 best_baseline=0.052244 old=0.960188 ROC=0.902218
+N48_bank6: aware=0.087618 best_baseline=0.160813 old=0.961066 ROC=0.902218
+N48_bank7: aware=0.018116 best_baseline=0.077623 old=0.910085 ROC=0.902218
+N48_bank8: aware=0.060634 best_baseline=0.082710 old=0.964173 ROC=0.902218
+N48_bank9: aware=0.002520 best_baseline=0.083466 old=0.897927 ROC=0.902218
+N48_bank10: aware=0.012248 best_baseline=0.087508 old=0.917847 ROC=0.902218
+N48_bank11: aware=0.048844 best_baseline=0.122428 old=0.984347 ROC=0.902218
+N4_bank0: aware=0.000000 best_baseline=0.321983 old=0.731250 ROC=0.792000
+N4_bank1: aware=0.434000 best_baseline=0.434000 old=0.842000 ROC=0.850000
+N4_bank2: aware=0.285250 best_baseline=0.293125 old=0.902000 ROC=0.850000
+N4_bank3: aware=0.058333 best_baseline=0.190625 old=0.818000 ROC=0.711111
+N4_bank4: aware=0.043750 best_baseline=0.247283 old=0.830000 ROC=0.850000
+N4_bank5: aware=0.604286 best_baseline=0.604286 old=0.946000 ROC=0.850000
+N4_bank6: aware=0.133333 best_baseline=0.153409 old=0.366667 ROC=0.603000
+N4_bank7: aware=0.050000 best_baseline=0.123214 old=0.865000 ROC=0.711111
+N4_bank8: aware=0.100000 best_baseline=0.118103 old=0.315000 ROC=0.450000
+N4_bank9: aware=0.112500 best_baseline=0.134615 old=0.620000 ROC=0.792000
+N4_bank10: aware=0.059306 best_baseline=0.190625 old=0.890000 ROC=0.850000
+N4_bank11: aware=0.100000 best_baseline=0.100000 old=0.183333 ROC=0.355556
+{
+  "seed": 20261218,
+  "banks_per_scale": 12,
+  "cases": 50,
+  "rows": 350,
+  "strict_roc_improvements": 40,
+  "aware_beats_all_listed_baselines": 2,
+  "aware_below_best_baseline": 43,
+  "adaptive_choice_cases": 33,
+  "oracle_certificates": 12,
+  "limitations": "Exact nominal model; seven specified finite-memory policies; restricted disjoint time pools; threshold interpolation not global optimum; synthetic cases; ROC bound reveals restoration and permits reference reuse. No novelty or human-data inference."
+}
+PASS: exact matched-risk window study

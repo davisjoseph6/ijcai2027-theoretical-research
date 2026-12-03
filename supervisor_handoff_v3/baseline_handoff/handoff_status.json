@@ -1,0 +1,43 @@
+{
+  "status": "COLLECTED_FOR_PRIVATE_REVIEW",
+  "scientific_approval": "NOT_ASSESSED",
+  "baseline_commit": "e69f6bc77e151ddefdd3a5dbe2732cafe9246aef",
+  "phase14_hashes_verified": 30,
+  "working_reference_files_present": {
+    "T1_author_derivation.md": true,
+    "T2_author_derivation.md": true,
+    "T3_author_derivation.md": true,
+    "homogeneous_recurrence.py": true,
+    "recurrence_results.txt": true,
+    "t3_reference/verify_t3_reference.py": true,
+    "t3_reference/phase6_witnesses.json": true,
+    "t3_reference/verification.txt": true,
+    "t3_reference/REVIEW_RECORD.md": true,
+    "phase15_review/REVIEW_AND_SCOPE.md": true,
+    "phase15_review/check_original_gate.py": true,
+    "phase15_review/gate_check.txt": true,
+    "phase16/SCIENTIFIC_POSITIONING.md": true
+  },
+  "user_record_files_present_nonempty": {
+    "supervisor_scope.md": false,
+    "ijcai_chair_reply.md": false,
+    "human_review.md": false,
+    "author_proof_index.md": false,
+    "novelty_comparison.md": false
+  },
+  "missing_working_references": [],
+  "missing_user_records": [
+    "supervisor_scope.md",
+    "ijcai_chair_reply.md",
+    "human_review.md",
+    "author_proof_index.md",
+    "novelty_comparison.md"
+  ],
+  "limitations": [
+    "Record presence is not authenticity, independent review, approval or policy eligibility.",
+    "AI-assisted working references are not independent author derivations or submission text.",
+    "Phase 14 covers selected experiments and used an existing environment.",
+    "No production or participant data collected by this script; inspect user-supplied records before sharing.",
+    "Private supervisor review only; not anonymized for conference submission."
+  ]
+}

@@ -1,0 +1,4 @@
+COMMAND: ["/home/davis/ijcai2027_theory/.venv-theory/bin/python", "-B", "-m", "src.suffix_structure"]
+Homogeneous K=12 m=3: uniform slope bounds 16 96/5
+Exact recurrence slope 19234337489671396/1028920188239325 alpha0 1/1000
+PASS: suffix-sum and monotone recurrence certificates

@@ -1,0 +1,27 @@
+{
+  "base": "d0ee0b49194ba2504d8f24bc2754ce19bdb1f10b",
+  "commit": "e69f6bc77e151ddefdd3a5dbe2732cafe9246aef",
+  "completed": [
+    "regression",
+    "core_witnesses",
+    "suffix_benchmark",
+    "t8_20261216",
+    "t8_20261216_verify",
+    "t8_20261217",
+    "t8_20261217_verify",
+    "t8_20261218",
+    "t8_20261218_verify",
+    "t9_20261219",
+    "t9_20261220"
+  ],
+  "extended": true,
+  "finished_utc": "2026-12-03T10:58:28.222523+00:00",
+  "limitations": [
+    "Existing virtual environment, not fresh dependency installation",
+    "Selected experiments only; no human proof review, novelty determination, calibration or production validation",
+    "Hashes establish integrity, not authenticity or independent review"
+  ],
+  "started_utc": "2026-12-03T10:57:38.400532+00:00",
+  "status": "PASS",
+  "tracked_files": 53
+}

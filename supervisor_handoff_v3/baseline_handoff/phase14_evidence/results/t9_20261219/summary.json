@@ -1,0 +1,12 @@
+{
+  "seed": 20261219,
+  "random_banks": 36,
+  "cases": 44,
+  "small_lp_checks": 39,
+  "closed_lp": 39,
+  "recurrence_certificates": 35,
+  "nonmonotone": 9,
+  "independent_path_check_groups": 99,
+  "strict_upper_over_exact": 26,
+  "limitations": "Exact rational synthetic checks; shared controls; no human proof review; ratio restricted to low alpha and exact Cmax; heterogeneous suffix enumeration may be exponential."
+}

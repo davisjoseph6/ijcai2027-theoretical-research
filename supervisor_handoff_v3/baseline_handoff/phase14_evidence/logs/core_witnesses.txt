@@ -1,0 +1,12 @@
+COMMAND: ["/home/davis/ijcai2027_theory/.venv-theory/bin/python", "-B", "-m", "experiments.verify_core_witnesses_independent"]
+Phase 6 original adaptive: 1007/1350 fixed: 2135843/3096900 gap: 34843/619380
+Phase 6 zero adaptive: 209/260 fixed: 209/260 gap: 0
+Phase 6 mean adaptive: 44367/69320 fixed: 44367/69320 gap: 0
+Phase 6 one adaptive: 13/48 fixed: 13/48 gap: 0
+Phase 9 full-path slope: 968832/129559 paths: 632
+Phase 9 fixed/adaptive endpoints: 388677/11122600 129559/2961000
+Phase 9 endpoint extension: 725400841/82335046500
+Phase 9 endpoint power adaptive 13456/41125
+Phase 9 endpoint power fixed 401080339/1315300875
+PASS: independent full-path endpoint and slope certificates
+PASS: 8 Phase 6 global certificates, 2 Phase 9 endpoint certificates, 2 Phase 9 global certificates, full-path slope bound

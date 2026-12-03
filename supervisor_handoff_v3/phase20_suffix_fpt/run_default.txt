@@ -1,0 +1,19 @@
+Scale: 100 10 3 7761600 -> 16
+Scale: 1000 20 4 16898186898000 -> 17
+Scale: 10000 25 4 219868024198680000 -> 22
+Scale: 2000 15 5 350243077800528000 -> 55
+Scale: 200 10 6 296671054680000 -> 2400
+{
+  "seed": 20261205,
+  "random_banks": 32,
+  "total_cases": 46,
+  "full_lp_comparisons": 40,
+  "full_suffix_dominance_checks": 2822,
+  "full_path_cases": 34,
+  "alarm_paths_checked": 31342,
+  "nonmonotone_selected_cases": 7,
+  "max_N": 10000,
+  "max_m": 6,
+  "all_certificates_pass": true
+}
+PASS: exact generalized suffix certificates

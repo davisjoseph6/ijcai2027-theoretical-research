@@ -1,0 +1,10 @@
+{
+  "implementation": "CPython",
+  "machine": "x86_64",
+  "os": "Linux",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "python": "3.12.3"
+}

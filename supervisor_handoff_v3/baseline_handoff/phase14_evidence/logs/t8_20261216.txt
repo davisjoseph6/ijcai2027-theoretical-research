@@ -1,0 +1,24 @@
+COMMAND: ["/home/davis/ijcai2027_theory/.venv-theory/bin/python", "-B", "-m", "experiments.t8_window_study", "--seed", "20261216", "--banks", "2", "--output", "/home/davis/ijcai_phase14_extended_evidence/results/t8_20261216"]
+homogeneous_moderate: aware=0.274555 best_baseline=0.274555 old=0.833250 ROC=0.408000
+homogeneous_qualified: aware=0.934505 best_baseline=0.953697 old=1.000000 ROC=0.998698
+N12_bank0: aware=0.232945 best_baseline=0.272616 old=0.957200 ROC=0.873000
+N12_bank1: aware=0.268467 best_baseline=0.327573 old=0.955040 ROC=0.873000
+N24_bank0: aware=0.216645 best_baseline=0.215269 old=0.985060 ROC=0.933307
+N24_bank1: aware=0.209044 best_baseline=0.209044 old=0.964379 ROC=0.933307
+N48_bank0: aware=0.037626 best_baseline=0.091382 old=0.941120 ROC=0.902218
+N48_bank1: aware=0.087625 best_baseline=0.139002 old=0.962524 ROC=0.902218
+N4_bank0: aware=0.000000 best_baseline=0.138462 old=0.630000 ROC=0.603000
+N4_bank1: aware=0.275000 best_baseline=0.328125 old=0.600000 ROC=0.711111
+{
+  "seed": 20261216,
+  "banks_per_scale": 2,
+  "cases": 10,
+  "rows": 70,
+  "strict_roc_improvements": 9,
+  "aware_beats_all_listed_baselines": 1,
+  "aware_below_best_baseline": 7,
+  "adaptive_choice_cases": 6,
+  "oracle_certificates": 2,
+  "limitations": "Exact nominal model; seven specified finite-memory policies; restricted disjoint time pools; threshold interpolation not global optimum; synthetic cases; ROC bound reveals restoration and permits reference reuse. No novelty or human-data inference."
+}
+PASS: exact matched-risk window study

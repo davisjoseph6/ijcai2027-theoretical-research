@@ -1,0 +1,12 @@
+{
+  "seed": 20261218,
+  "banks_per_scale": 12,
+  "cases": 50,
+  "rows": 350,
+  "strict_roc_improvements": 40,
+  "aware_beats_all_listed_baselines": 2,
+  "aware_below_best_baseline": 43,
+  "adaptive_choice_cases": 33,
+  "oracle_certificates": 12,
+  "limitations": "Exact nominal model; seven specified finite-memory policies; restricted disjoint time pools; threshold interpolation not global optimum; synthetic cases; ROC bound reveals restoration and permits reference reuse. No novelty or human-data inference."
+}

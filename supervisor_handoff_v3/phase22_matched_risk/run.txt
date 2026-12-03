@@ -1,0 +1,8 @@
+Run policies: 364 + never alarm; arbitrary ex ante mixture
+Complete binary histories per law: 4096
+DP versus direct full-history first-alarm distributions: 3285
+Scan: FA 0.02434606740978391 worst timely 0.9658370822363337
+Optimal run mixture: FA 0.01015251587631059 worst timely 0.9586977852114169
+Exact gap: 5822808112889570464107977757873677762301798913389/815599644134078183719937921875000000000000000000000 = 0.007139297024916733
+Certified box radius: 1/10000 gap lower: 0.002339297024916733 scan FA upper: 0.02554606740978391
+PASS: all exact comparisons and global mixture certificate

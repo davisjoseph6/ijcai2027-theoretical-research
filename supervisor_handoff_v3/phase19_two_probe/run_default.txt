@@ -1,0 +1,17 @@
+Nonmonotone witness: slope 11/2 monotone-only 81/16 alpha0 1/25
+Scale: 50 10 pair columns 22050 -> 18
+Scale: 200 20 pair columns 756200 -> 38
+Scale: 2000 25 pair columns 95952000 -> 48
+Scale: 10000 25 pair columns 2399760000 -> 48
+{
+  "seed": 20261203,
+  "random_small_banks": 48,
+  "total_cases": 56,
+  "exact_full_lp_comparisons": 52,
+  "full_path_cases": 41,
+  "full_alarm_paths_checked": 35990,
+  "nonmonotone_used_cases": 3,
+  "max_N": 10000,
+  "all_certificates_pass": true
+}
+PASS: all exact certificates

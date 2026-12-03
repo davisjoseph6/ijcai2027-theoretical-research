@@ -1,0 +1,13 @@
+{
+  "seed": 20261206,
+  "random_banks": 48,
+  "total_cases": 62,
+  "full_lp_comparisons": 56,
+  "full_suffix_dominance_checks": 2847,
+  "full_path_cases": 48,
+  "alarm_paths_checked": 39846,
+  "nonmonotone_selected_cases": 6,
+  "max_N": 10000,
+  "max_m": 6,
+  "all_certificates_pass": true
+}

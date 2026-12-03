@@ -1,0 +1,11 @@
+{
+  "seed": 20261204,
+  "random_small_banks": 64,
+  "total_cases": 72,
+  "exact_full_lp_comparisons": 68,
+  "full_path_cases": 57,
+  "full_alarm_paths_checked": 46086,
+  "nonmonotone_used_cases": 5,
+  "max_N": 10000,
+  "all_certificates_pass": true
+}

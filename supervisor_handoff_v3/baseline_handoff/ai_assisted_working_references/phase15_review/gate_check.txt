@@ -1,0 +1,9 @@
+K= 12 m= 5 p= 97/100 g= 1/10 rho= 1/50 f= 1/1000000000000000000 alpha= 1/20
+Likelihood ratio gate: 20
+Uniform loose likelihood-ratio bound: 1844322999999999997/250000000000000000 = 7.377292
+Exact maximum over homogeneous paths and times: 1.4408355534449733
+Gate-constrained timely detection: 0 (all onsets, all item selectors)
+Scan FA upper bound: 1289979/625000000 = 0.0020639664
+Scan reference count tail: 0.94810774819392
+Scan certified timely power: 923975474275457117613/976562500000000000000 = 0.946150885658068
+PASS: exact gate obstruction and separate qualified-scan certificate

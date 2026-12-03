@@ -1,0 +1,19 @@
+COMMAND: ["/home/davis/ijcai2027_theory/.venv-theory/bin/python", "-B", "-m", "experiments.t9_suffix_structure_study", "--seed", "20261219", "--banks", "18", "--output", "/home/davis/ijcai_phase14_extended_evidence/results/t9_20261219"]
+homogeneous_12_3 slope 18.693711824806304 uniform/exact 0.8559027843131837 threshold 0.001
+homogeneous_20_5 slope 194.54898935340057 uniform/exact 0.8162468513857859 threshold 1e-05
+homogeneous_50_5 slope 68.55918655864282 uniform/exact 0.9264987405541562 threshold 1e-05
+homogeneous_100_5 slope 32.97173191077639 uniform/exact 0.9632493702770781 threshold 1e-05
+homogeneous_200_5 slope 16.17726228814103 uniform/exact 0.9816246851385391 threshold 1e-05
+{
+  "seed": 20261219,
+  "random_banks": 36,
+  "cases": 44,
+  "small_lp_checks": 39,
+  "closed_lp": 39,
+  "recurrence_certificates": 35,
+  "nonmonotone": 9,
+  "independent_path_check_groups": 99,
+  "strict_upper_over_exact": 26,
+  "limitations": "Exact rational synthetic checks; shared controls; no human proof review; ratio restricted to low alpha and exact Cmax; heterogeneous suffix enumeration may be exponential."
+}
+PASS: suffix structure study

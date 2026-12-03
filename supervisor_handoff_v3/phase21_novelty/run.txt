@@ -1,0 +1,18 @@
+m 2 rho 1 exposed 2 minimum gap 1/2
+m 2 rho 107/108 exposed 2 minimum gap 55/108
+m 3 rho 1 exposed 6 minimum gap 1/2
+m 3 rho 1535/1536 exposed 6 minimum gap 787459/1572864
+m 4 rho 1 exposed 24 minimum gap 1/2
+m 4 rho 24999/25000 exposed 24 minimum gap 1953281278131/3906250000000
+m 5 rho 1 exposed 120 minimum gap 1/2
+m 5 rho 466559/466560 exposed 120 minimum gap 789733608418143871493/1579460446107205632000
+{
+  "scalar_counterexample": {
+    "full_slope": "11/2",
+    "scalar_first_max_only_slope": "81/16",
+    "difference": "7/16"
+  },
+  "total_weighted_comparisons": 3669560,
+  "total_latent_lr_checks": 7104,
+  "status": "PASS_EXACT_ARITHMETIC_NOT_PEER_REVIEW"
+}

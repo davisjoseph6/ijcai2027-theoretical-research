@@ -1,0 +1,67 @@
+
+Manual benchmark: K=4, m=2, J=3
+z = 4 rho = 1/2
+Coefficients: (10, 4)
+Primal x: (1/10, 3/50, 19/250)
+Dual y: (19/250, 3/50, 1/10)
+Row coverage: (1, 1, 1)
+Column prices: (1, 1, 1)
+Primal objective: 59/250
+Dual objective: 59/250
+Optimal slope: 250/59
+Decimal slope: 4.2372881356
+PASS: exact primal-dual certificate
+
+Certain restoration: K=4, m=2, J=3
+z = 4 rho = 1
+Coefficients: (4, 4)
+Primal x: (1/4, 0, 1/4)
+Dual y: (1/4, 0, 1/4)
+Row coverage: (1, 1, 1)
+Column prices: (1, 1, 1)
+Primal objective: 1/2
+Dual objective: 1/2
+Optimal slope: 2
+Decimal slope: 2.0000000000
+PASS: exact primal-dual certificate
+
+No restoration: K=4, m=2, J=3
+z = 4 rho = 0
+Coefficients: (16, 4)
+Primal x: (1/16, 3/64, 13/256)
+Dual y: (13/256, 3/64, 1/16)
+Row coverage: (1, 1, 1)
+Column prices: (1, 1, 1)
+Primal objective: 41/256
+Dual objective: 41/256
+Optimal slope: 256/41
+Decimal slope: 6.2439024390
+PASS: exact primal-dual certificate
+
+Single-probe window: K=5, m=1, J=5
+z = 4 rho = 1/2
+Coefficients: (4)
+Primal x: (1/4, 1/4, 1/4, 1/4, 1/4)
+Dual y: (1/4, 1/4, 1/4, 1/4, 1/4)
+Row coverage: (1, 1, 1, 1, 1)
+Column prices: (1, 1, 1, 1, 1)
+Primal objective: 5/4
+Dual objective: 5/4
+Optimal slope: 4/5
+Decimal slope: 0.8000000000
+PASS: exact primal-dual certificate
+
+Three-probe window: K=12, m=3, J=10
+z = 8 rho = 1/2
+Coefficients: (148, 36, 8)
+Primal x: (1/148, 7/1369, 1043/202612, 19597/3748322, 1444233/277375828, 13361376/2565726409, 1977843631/379727508532, 36588158579/7024958907842, 2707532170805/519846959180308, 25044725697035/4808584372417849)
+Dual y: (25044725697035/4808584372417849, 2707532170805/519846959180308, 36588158579/7024958907842, 1977843631/379727508532, 13361376/2565726409, 1444233/277375828, 19597/3748322, 1043/202612, 7/1369, 1/148)
+Row coverage: (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+Column prices: (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+Primal objective: 1028920188239325/19234337489671396
+Dual objective: 1028920188239325/19234337489671396
+Optimal slope: 19234337489671396/1028920188239325
+Decimal slope: 18.6937118248
+PASS: exact primal-dual certificate
+
+PASS: all five homogeneous recurrence cases

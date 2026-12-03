@@ -1,0 +1,2 @@
+COMMAND: ["/home/davis/ijcai2027_theory/.venv-theory/bin/python", "-B", "-m", "experiments.verify_t8_window", "/home/davis/ijcai_phase14_extended_evidence/results/t8_20261218"]
+PASS: 50 cases; 350 matched-risk policies; 12 global oracle certificates

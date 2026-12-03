@@ -1,0 +1,8 @@
+original: adaptive=1007/1350 fixed=2135843/3096900 gap=34843/619380
+zero: adaptive=209/260 fixed=209/260 gap=0
+mean: adaptive=44367/69320 fixed=44367/69320 gap=0
+one: adaptive=13/48 fixed=13/48 gap=0
+Conservative continuity modulus: 6503/1006000
+Original gap lower: 674910043/15577407000
+Amplification lower: 118379659/3894351750
+PASS: eight exact Phase 6 certificates; continuity arithmetic
